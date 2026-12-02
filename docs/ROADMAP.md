@@ -79,7 +79,7 @@ Estado vivo del [plan maestro](specs/2026-09-21-plan-maestro.md). Cada ítem cit
   - [x] CrewAI: D6 queda en 2 (adenda de D-003) y, como en smolagents, la respuesta forzada comunica el número del ticket, 12-nov-2026. No está en E4, así que no lleva calibración del oráculo
 - [x] Medición del costo de incorporación por adaptador (§5.7). Evidencia: [D-014](decisiones.md) y `python -m experiments.portability`, 11-nov-2026: ningún framework modificó el núcleo; adaptadores de 130 a 150 líneas, frente a las 124 del de Claude Agent SDK
 - [x] Mapeo del esquema a las convenciones GenAI de OpenTelemetry (§5). Evidencia: [D-015](decisiones.md), [`docs/otel.md`](otel.md) y `src/agentproof/otel.py`, 11-nov-2026, sobre el commit `e6658f14` de las convenciones
-- [ ] *(opcional)* Edición sin framework y su adaptador
+- ~~*(opcional)* Edición sin framework y su adaptador~~ Descartada el 2-dic-2026: la portabilidad de la arquitectura ya quedó comprobada en cuatro frameworks, y una edición más no cambiaba ninguna conclusión
 - [x] **Hito:** E4 ejecutable y tabla de costo de incorporación. E4 se ejecutó el 11-nov-2026 (rama `f5-e4`)
 
 ## F5 E1 y E4 — objetivo: noviembre
@@ -126,3 +126,7 @@ Estado vivo del [plan maestro](specs/2026-09-21-plan-maestro.md). Cada ítem cit
   - [x] Observaciones del tutor al tercer entregable, 17-nov-2026: integración continua en verde (instala el grupo `studio` para la prueba de la interfaz de Gradio), cifras finales de pruebas (1169 en la integración continua, 26 en vivo aparte), la portabilidad del capítulo 3 dice lo que se comprobó, D1 y D3 reconocidos como limitación de sensibilidad, el α negativo de E3 interpretado como tal y la portabilidad delimitada: arquitectura en cuatro frameworks, detección replicada en dos
 - [x] Prueba de consistencia de las cifras del texto: verifica contra el análisis unas 30–40 cifras clave de los capítulos 6 y 7 (TPR, FPR, κ, porcentajes y conteos), y falla en la integración continua si alguna no coincide. Decidida el 12-nov-2026 en lugar de convertir cada cifra en una macro; se hace al cerrar el documento, después del resumen, el abstract y la lectura completa del autor, y antes del tag `entrega-final`. Evidencia: `tests/test_thesis_consistency.py`, 21-nov-2026: recalcula desde `results/` unas cincuenta cifras de los capítulos 6 y 7 (ejecución, aprobación y pass^k, detección por operador, precisión y F1, sensibilidad, E2, E3, auditoría y desacuerdos) y comprueba que `results/f6/analisis.json` es el que dan las etiquetas de los anotadores; probada alterando ocho cifras del texto, que hicieron fallar sus pruebas
 - [ ] T5 Defensa, entrega, tag `entrega-final` y decisión sobre el historial del prototipo previo — dic
+  - [x] Entrega del tercer entregable en D2L: resumen de actividades firmado por el tutor y documento final de 92 páginas, compilado desde main
+  - [x] Historial del prototipo previo: no se menciona, 2-dic-2026
+  - [ ] Tag `entrega-final`
+  - [ ] Defensa
