@@ -128,5 +128,6 @@ Estado vivo del [plan maestro](specs/2026-09-21-plan-maestro.md). Cada ítem cit
 - [ ] T5 Defensa, entrega, tag `entrega-final` y decisión sobre el historial del prototipo previo — dic
   - [x] Entrega del tercer entregable en D2L: resumen de actividades firmado por el tutor y documento final de 92 páginas, compilado desde main
   - [x] Historial del prototipo previo: no se menciona, 2-dic-2026
+  - [x] Agradecimientos, entre la aclaración para publicación y el resumen; documento de 93 páginas al 14-dic-2026
   - [ ] Tag `entrega-final`
   - [ ] Defensa
