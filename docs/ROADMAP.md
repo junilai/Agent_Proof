@@ -129,5 +129,6 @@ Estado vivo del [plan maestro](specs/2026-09-21-plan-maestro.md). Cada ítem cit
   - [x] Entrega del tercer entregable en D2L: resumen de actividades firmado por el tutor y documento final de 92 páginas, compilado desde main
   - [x] Historial del prototipo previo: no se menciona, 2-dic-2026
   - [x] Agradecimientos, entre la aclaración para publicación y el resumen; documento de 93 páginas al 14-dic-2026
-  - [x] Tag `entrega-final` sobre la versión final con agradecimientos (a770272)
+  - [x] Correcciones finales del tutor, 15-dic-2026: condiciones de E1 y E4, significancia de Benjamini-Hochberg distinta del criterio de regresión, sesgo del evaluador entre versiones, auditoría de 36 trazas con concordancia ponderada, enlace al repositorio, correcciones editoriales y «prerregistro» unificado
+  - [x] Tag `entrega-final` sobre la versión definitiva, con los agradecimientos y las correcciones finales del tutor
   - [x] Defensa, 11-dic-2026
