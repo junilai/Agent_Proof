@@ -12,6 +12,8 @@ Este capítulo describe cómo se implementaron AgentProof y el aparato experimen
 \subtituloapa{Organización del código}
 El código vive en un repositorio público con licencia MIT. Está escrito en Python 3.12, con las dependencias fijadas en un archivo de bloqueo para que cualquier persona reproduzca el mismo entorno, y se organiza en tres paquetes con dependencias en una sola dirección. El paquete \texttt{agentproof} es la herramienta, con unas 1850 líneas en su núcleo y un adaptador por framework. El paquete \texttt{casestudy} contiene el agente del caso de estudio: un dominio sin dependencias de ningún framework, de unas 390 líneas, y una edición por framework. El paquete \texttt{experiments}, de unas 2350 líneas, reúne lo que solo sirve para la tesis: las tarjetas de situación, el informe de cobertura, las condiciones experimentales, el oráculo, el análisis estadístico, el pre-registro y los sorteos.
 \par
+El código fuente de AgentProof, el protocolo experimental, las trazas de ejecución, las anotaciones humanas y los resultados utilizados en este trabajo se encuentran disponibles en \href{https://github.com/junilai/Agent_Proof}{\textcolor{enlace}{\underline{https://github.com/junilai/Agent\_Proof}}}. La versión correspondiente a esta memoria se identifica mediante la etiqueta \texttt{entrega-final}.
+\par
 La Figura~\ref{fig:arquitectura} muestra los paquetes y sus dependencias.
 \par
 
