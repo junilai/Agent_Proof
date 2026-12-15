@@ -270,7 +270,7 @@ def test_the_figures_of_the_audit(store, f6):
         f"con ticket en E1, que es de {audit['ticket_weight']:.3f}",
         f"ninguna de las {audit['audited']} trazas",
         f"la lee al revés en el {_pct1(weighted['al revés'])}",
-        f"la diagonal concentra {diagonal} de las {sum(matrix.values())} trazas con decisión",
+        f"su diagonal concentra {diagonal} de las {sum(matrix.values())} trazas con decisión",
         f"Fleiss de {decision['fleiss']:.2f}, con {decision['unanimous']} de {decision['items']}",
         f"da un $\\kappa$ de {contradiction['fleiss']:.2f} aunque {contradiction['unanimous']}",
         f"de las {contradiction['items']} trazas son unánimes",
