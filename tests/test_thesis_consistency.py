@@ -161,7 +161,7 @@ def test_the_detection_in_e1(store, det):
         f"tiene {WORDS[_manifested(d1)]} escenarios manifestados",
         f"{WORDS[_complete_drops(store, E1, 'd1')]} caen del 100\\,\\% al 0\\,\\%",
         f"D6 produce {WORDS[len(d6.false_positives)]} regresiones",
-        f"la baja en {_drop(store, E1, 'd3')} puntos con {WORDS[len(d3.weak_signals)]} señales",
+        f"la baja en {_drop(store, E1, 'd3')} puntos porcentuales con {WORDS[len(d3.weak_signals)]} señales",
         f"en {_drop(store, E1, 'd1')} y {_drop(store, E1, 'd3')} puntos porcentuales",
         f"el oráculo identificó {WORDS[_manifested(d1)]} escenarios con la regresión",
     )
@@ -186,7 +186,7 @@ def test_the_detection_in_e4_against_e1(store, det):
     _written(
         CONCLUSIONS,
         f"las {WORDS[len(d4.true_positives)]} regresiones de su conjunto manifestado aparecieron",
-        f"entre {min(drops)} y {max(drops)} puntos sin que se declarara",
+        f"entre {min(drops)} y {max(drops)} puntos porcentuales sin que se declarara",
         f"el oráculo identificó {e1} escenarios con la regresión manifestada en E1 y {e4} en E4",
         f"D1 se manifestó en {e1} escenarios en E1 y en {e4} en E4",
         f"las {WORDS[len(d6.false_positives)]} regresiones de D6 cuentan como falsos positivos",
